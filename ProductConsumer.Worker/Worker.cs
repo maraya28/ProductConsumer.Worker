@@ -21,7 +21,7 @@ namespace ProductConsumer.Worker
 
                 foreach (var p in products)
                 {
-                    var evt = new ProductUpdatedEvent(p.Id, p.Name, p.Description);
+                    var evt = new ProductAddedEvent(Guid.NewGuid().ToString(), p.Id, p.Name, p.Description);
                     await publisher.PublishAsync(evt);
                 }
 

@@ -13,13 +13,13 @@ namespace ProductConsumer.Bus
             _sender = client.CreateSender("products-queue");
         }
 
-        public async Task PublishAsync(ProductUpdatedEvent evt)
+        public async Task PublishAsync(ProductAddedEvent evt)
         {
             var json = JsonSerializer.Serialize(evt);
             var message = new ServiceBusMessage(json)
             {
-                MessageId = evt.Id,
-                Subject = "ProductsUpdated"
+                MessageId = evt.messageId,
+                Subject = "ProductAdded"
             };
 
             await _sender.SendMessageAsync(message);
