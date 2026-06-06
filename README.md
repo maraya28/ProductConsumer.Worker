@@ -1,1 +1,1 @@
-# ProductConsumerWorker
+# ProductConsumer.Worker
