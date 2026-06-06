@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-ProductConsumer.Worker-e558ff84-7d95-45d4-a2dd-d71a974ea0f5</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProductConsumer.Bus\ProductConsumer.Bus.csproj" />
+    <ProjectReference Include="..\ProductConsumer.Client\ProductConsumer.Client.csproj" />
+    <ProjectReference Include="..\ProductConsumer.Infrastructure\ProductConsumer.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

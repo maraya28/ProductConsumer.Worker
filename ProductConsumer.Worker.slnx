@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProductConsumer.Bus/ProductConsumer.Bus.csproj" Id="dd28a0ed-ed8a-42b5-8c9d-2870b9f7e0fb" />
+  <Project Path="ProductConsumer.Client/ProductConsumer.Client.csproj" Id="24b91b2e-528e-4f56-a8de-bcda76c64a40" />
+  <Project Path="ProductConsumer.Infrastructure/ProductConsumer.Infrastructure.csproj" Id="e6fa78b9-512b-42d8-8430-3dd3b857825f" />
+  <Project Path="ProductConsumer.Worker/ProductConsumer.Worker.csproj" />
+</Solution>
